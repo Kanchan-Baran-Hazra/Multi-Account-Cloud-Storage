@@ -1,0 +1,14 @@
+# /etc/systemd/system/multicloud.service   (systemctl enable --now multicloud)
+[Unit]
+Description=Multi-Account Cloud Storage API
+After=network.target
+
+[Service]
+User=www-data
+WorkingDirectory=/opt/multi_account_cloud_storage
+EnvironmentFile=/opt/multi_account_cloud_storage/.env
+ExecStart=/opt/multi_account_cloud_storage/.venv/bin/uvicorn backend.main:app --host 127.0.0.1 --port 8000 --workers 1
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
