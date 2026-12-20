@@ -54,3 +54,7 @@ app.include_router(preview.router)
 @app.get("/health")
 def health():
     return {"status": "ok"}
+
+@app.get("/")
+def health():
+    return {"message": "Server is running!"}
