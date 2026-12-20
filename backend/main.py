@@ -30,7 +30,11 @@ async def lifespan(app: FastAPI):
     job_runner.shutdown()
 
 
-app = FastAPI(title="Multi-Account Cloud Storage", lifespan=lifespan)
+app = FastAPI(
+    title="Multi-Account Cloud Storage",
+    lifespan=lifespan,
+    description="An API for managing multiple cloud storage accounts with file upload capabilities.",
+)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=config.CORS_ORIGINS,
@@ -55,6 +59,7 @@ app.include_router(preview.router)
 def health():
     return {"status": "ok"}
 
+
 @app.get("/")
-def health():
+def home():
     return {"message": "Server is running!"}
