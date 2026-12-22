@@ -13,6 +13,9 @@ local_accounts/
 frontend/node_modules/
 frontend/dist/
 
+frontend1/node_modules/
+frontend1/dist/
+
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

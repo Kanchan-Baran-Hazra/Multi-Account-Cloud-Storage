@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy - Pooled Drive</title>
+<style>
+:root{--ink:#17232b;--muted:#5d6b75;--line:#cfd6dc;--accent:#00677f;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--ink:#e6edf1;--muted:#9db0bc;--line:#2e3d47;--accent:#6cc4da}body{background:#10181d}}
+body{font:16px/1.65 "Public Sans","Segoe UI",system-ui,sans-serif;color:var(--ink);margin:0;background:#fff}
+@media (prefers-color-scheme:dark){body{background:#10181d}}
+main{max-width:720px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:2rem;margin:0 0 .25rem}h2{font-size:1.2rem;margin:2rem 0 .5rem}
+.meta{color:var(--muted);margin:0 0 2rem}a{color:var(--accent)}
+li{margin:.3rem 0}nav{margin-bottom:2rem;font-size:.95rem}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:.5rem .7rem;text-align:left;vertical-align:top}
+</style></head><body><main>
+<nav><a href="/">Pooled Drive</a> &middot; <a href="/terms.html">Terms of Service</a></nav>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective date: December 22, 2026</p>
+
+<p>Pooled Drive ("the app", "we") lets you connect several Google accounts and use their Google Drive storage together as one pool. This policy explains what information the app handles, why, and the choices you have. The app is operated by YOUR_NAME_OR_COMPANY. Contact: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>.</p>
+
+<h2>Information we collect</h2>
+<table>
+<tr><th>Information</th><th>Why we need it</th></tr>
+<tr><td>Your app account: email address and a salted, hashed password</td><td>To sign you in and keep your files separate from other users'.</td></tr>
+<tr><td>For each Google account you connect: its email address, display name, storage quota, and OAuth access and refresh tokens</td><td>To show you which accounts are connected, to calculate free space, and to upload and download your files in that account on your behalf.</td></tr>
+<tr><td>The files you upload, stored as encoded pieces ("chunks") in a folder named <em>MultiCloudStorage</em> in your own Google Drive</td><td>This is the service itself: storing and retrieving your files.</td></tr>
+<tr><td>File details in our database: file names, folders, sizes, types, checksums, upload status, and where each chunk is stored</td><td>To list your files, rebuild them, and check that they are intact.</td></tr>
+</table>
+<p>We do not collect your contacts, your emails, or any Drive files that the app did not create. We do not use advertising or analytics trackers.</p>
+
+<h2>Google user data</h2>
+<p>The app asks for one Google permission: <strong>Google Drive "drive.file"</strong> (https://www.googleapis.com/auth/drive.file). This lets the app see and manage only the files and folders it creates itself. It cannot read the rest of your Drive.</p>
+<ul>
+<li><strong>How it is used:</strong> only to provide the features you see in the app: uploading, downloading, previewing, streaming and deleting your files, and reading your storage quota.</li>
+<li><strong>Not sold or shared:</strong> we do not sell Google user data, do not use it for advertising, and do not transfer it to third parties, except where needed to run the service (for example, our hosting provider processes data on our behalf) or if the law requires it.</li>
+<li><strong>No human access:</strong> our staff do not read your files or Google data, unless you ask us for support and give permission, or it is needed for security or to follow the law.</li>
+</ul>
+<p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>How we store and protect data</h2>
+<ul>
+<li>Your files live in your own Google Drive accounts. Pieces are compressed, and encrypted too if the operator has turned on encryption. Each piece is verified with a SHA-256 checksum when read back.</li>
+<li>While an upload is in progress, a temporary copy of the file is held on our server. It is deleted when the upload completes. If an upload fails, the copy is kept only so the upload can be resumed, and is removed when you delete the file.</li>
+<li>Passwords are stored only as salted hashes. Google OAuth tokens are stored in our database on our server, which is access-restricted. Connections to the app use HTTPS.</li>
+<li>No system is perfectly secure. If we learn of a breach affecting your data, we will tell you as the law requires.</li>
+</ul>
+
+<h2>Cookies and local storage</h2>
+<p>The app stores your sign-in token in your browser's local storage so you stay signed in. We do not use advertising or tracking cookies.</p>
+
+<h2>Retention and deletion</h2>
+<ul>
+<li><strong>Delete a file:</strong> its chunks are removed from your Google Drive accounts and its records are removed from our database.</li>
+<li><strong>Disconnect a Google account:</strong> we delete the stored tokens and the account's record. Pieces already stored in that Drive remain there unless you delete the <em>MultiCloudStorage</em> folder yourself, and files that depended on them may become unreadable.</li>
+<li><strong>Revoke access:</strong> you can remove the app's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li><strong>Delete your app account and data:</strong> email <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a> from your registered address. We will delete your account, tokens and database records within 30 days. Delete your files and the <em>MultiCloudStorage</em> folders first if you also want them gone from Google Drive.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have the right to access, correct, export or delete your personal information, or to object to its processing. Email us and we will respond within a reasonable time.</p>
+
+<h2>Children</h2>
+<p>The app is not directed to children under 13 (or under 16 where local law requires), and we do not knowingly collect their information.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy we will update the date above and, for significant changes, notify you in the app or by email.</p>
+
+<h2>Contact</h2>
+<p>YOUR_NAME_OR_COMPANY &middot; <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+</main></body></html>
